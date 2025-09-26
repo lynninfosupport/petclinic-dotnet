@@ -1,0 +1,87 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = PetClinic
+build_property.RootNamespace = PetClinic
+build_property.ProjectDir = C:\Users\LynnM\Downloads\demo-aiaegh-petclinic-main\demo-aiaegh-petclinic-main\dotnet\pet-clinic\PetClinic\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = true
+build_property.MSBuildProjectDirectory = C:\Users\LynnM\Downloads\demo-aiaegh-petclinic-main\demo-aiaegh-petclinic-main\dotnet\pet-clinic\PetClinic
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Home/Welcome.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxXZWxjb21lLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Owners/CreateOrUpdateOwnerForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3duZXJzXENyZWF0ZU9yVXBkYXRlT3duZXJGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Owners/FindOwners.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3duZXJzXEZpbmRPd25lcnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Owners/OwnerDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3duZXJzXE93bmVyRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Owners/OwnersList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcT3duZXJzXE93bmVyc0xpc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Pets/CreateOrUpdatePetForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUGV0c1xDcmVhdGVPclVwZGF0ZVBldEZvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Vets/CreateOrUpdateVetForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmV0c1xDcmVhdGVPclVwZGF0ZVZldEZvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Vets/VetList.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmV0c1xWZXRMaXN0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/Visits/CreateOrUpdateVisitForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVmlzaXRzXENyZWF0ZU9yVXBkYXRlVmlzaXRGb3JtLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/LynnM/Downloads/demo-aiaegh-petclinic-main/demo-aiaegh-petclinic-main/dotnet/pet-clinic/PetClinic/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
